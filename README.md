@@ -10,7 +10,7 @@ A clean and centered loading spinner with animated text built using only HTML an
 * Easy to customize
 
 ## Project Structure
-act5_loading_spinner-main
+**act5_loading_spinner-main**
 * index.html
 * style.css
 * README.md
